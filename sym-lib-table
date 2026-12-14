@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "the78mole")(type "KiCad")(uri "${THE78MOLE_LIBS}/symbols/the78mole.kicad_sym")(options "")(descr "the78mole: eigene Symbole"))
+  (lib (name "CM4IO")(type "KiCad")(uri "${THE78MOLE_LIBS}/symbols/CM4IO.kicad_sym")(options "")(descr "Raspberry Pi CM4 IO-Board Symbole"))
+)

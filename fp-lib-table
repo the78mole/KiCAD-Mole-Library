@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "the78mole")(type "KiCad")(uri "${THE78MOLE_LIBS}/footprints/the78mole.pretty")(options "")(descr "the78mole: eigene Footprints"))
+  (lib (name "CM4IO")(type "KiCad")(uri "${THE78MOLE_LIBS}/footprints/CM4IO.pretty")(options "")(descr "Raspberry Pi CM4 IO-Board Footprints"))
+)

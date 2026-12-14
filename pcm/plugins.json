@@ -1,0 +1,27 @@
+{
+  "repository": {
+    "name": "the78mole KiCad Plugins",
+    "maintainer": {
+      "name": "the78mole",
+      "contact": {
+        "github": "https://github.com/the78mole"
+      }
+    }
+  },
+  "packages": [
+    {
+      "repo": "the78mole/KopperDigger",
+      "metadata": "packaging/metadata.json",
+      "icon": "packaging/resources/icon.png",
+      "version_asset": "\\.pcm-version\\.json$",
+      "max_versions": 20
+    },
+    {
+      "repo": "the78mole/DiggerRouter",
+      "metadata": "pcm/metadata.json",
+      "icon": "pcm/resources/icon.png",
+      "version_asset": "^pcm-version\\.json$",
+      "max_versions": 20
+    }
+  ]
+}

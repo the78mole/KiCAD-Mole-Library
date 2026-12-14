@@ -1,6 +1,13 @@
 # KiCAD-Mole-Library
 
-Alle eigenen KiCad-Bibliotheken von the78mole an einem Ort: Symbole, Footprints, 3D-Modelle und Design Blocks (Plugins folgen).
+[![PCM-Repository](https://github.com/the78mole/KiCAD-Mole-Library/actions/workflows/pcm-repository.yml/badge.svg?branch=main)](https://github.com/the78mole/KiCAD-Mole-Library/actions/workflows/pcm-repository.yml)
+[![GitHub Pages](https://img.shields.io/github/deployments/the78mole/KiCAD-Mole-Library/github-pages?label=pages)](https://the78mole.github.io/KiCAD-Mole-Library/)
+[![KiCad PCM](https://img.shields.io/badge/KiCad%20PCM-repository.json-314CB0)](https://the78mole.github.io/KiCAD-Mole-Library/repository.json)
+[![KopperDigger](https://img.shields.io/github/v/release/the78mole/KopperDigger?label=KopperDigger)](https://github.com/the78mole/KopperDigger/releases/latest)
+[![DiggerRouter](https://img.shields.io/github/v/release/the78mole/DiggerRouter?label=DiggerRouter)](https://github.com/the78mole/DiggerRouter/releases/latest)
+[![KiCad](https://img.shields.io/badge/KiCad-9%20%7C%2010-314CB0)](https://www.kicad.org/)
+
+Alle eigenen KiCad-Bibliotheken von the78mole an einem Ort: Symbole, Footprints, 3D-Modelle und Design Blocks, dazu ein gemeinsames Repository für den Plugin-Manager (PCM) mit den Plugins KopperDigger und DiggerRouter.
 
 | Ordner        | Inhalt                                                        | Herkunft                                                                 |
 |---------------|---------------------------------------------------------------|--------------------------------------------------------------------------|

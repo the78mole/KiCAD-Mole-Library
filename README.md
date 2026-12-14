@@ -24,3 +24,17 @@ Die Historie der Quell-Repositories ist per `git subtree` erhalten.
 Alle eigenen 3D-Modelle werden in den Footprints über
 `${THE78MOLE_LIBS}/3dmodels/…` referenziert. Modelle aus der KiCad-Standardbibliothek
 nutzen weiterhin die KiCad-Variablen (`${KICADx_3DMODEL_DIR}`).
+
+## Plugins über den Plugin-Manager (PCM)
+
+Die Plugins [KopperDigger](https://github.com/the78mole/KopperDigger) und
+[DiggerRouter](https://github.com/the78mole/DiggerRouter) bleiben in ihren
+eigenen Repositories, sind aber über ein gemeinsames PCM-Repository
+installierbar. In KiCad unter *Plugin- und Inhaltsverwaltung → Repositories
+verwalten* diese Adresse hinzufügen:
+
+```
+https://the78mole.github.io/KiCAD-Mole-Library/repository.json
+```
+
+Details und Einrichtung: [`pcm/README.md`](pcm/README.md).

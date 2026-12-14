@@ -1,0 +1,110 @@
+name: PCM-Repository
+
+# Gemeinsames KiCad-PCM-Repository für die Plugins (KopperDigger, DiggerRouter, ...).
+# Die Plugins bleiben in ihren Repositories und veröffentlichen dort Releases
+# mit PCM-Paket und *pcm-version.json. Dieser Workflow sammelt sie ein
+# (pcm/build_repository.py, Liste in pcm/plugins.json) und veröffentlicht
+# repository.json, packages.json und resources.zip auf GitHub Pages.
+#
+# Auslöser:
+#   - Änderungen an pcm/ oder an diesem Workflow
+#   - repository_dispatch "pcm-update": schicken die Plugin-Repositories nach
+#     einem Release (optional, braucht dort ein Token)
+#   - alle 6 Stunden, falls ein Release ohne Dispatch hinzukam
+#   - von Hand (Actions → PCM-Repository → Run workflow)
+# Pull Requests bauen und prüfen nur, veröffentlicht wird vom Standardzweig.
+
+on:
+  push:
+    paths:
+      - "pcm/**"
+      - ".github/workflows/pcm-repository.yml"
+  pull_request:
+    paths:
+      - "pcm/**"
+      - ".github/workflows/pcm-repository.yml"
+  repository_dispatch:
+    types: [pcm-update]
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pcm-repository-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Repository bauen
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      publish: ${{ steps.target.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Veröffentlichen? (nur vom Standardzweig, nicht aus Pull Requests)
+        id: target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          default="$(gh api "repos/$GITHUB_REPOSITORY" --jq .default_branch)"
+          publish=false
+          if [ "$GITHUB_EVENT_NAME" != pull_request ] && [ "$GITHUB_REF" = "refs/heads/$default" ]; then
+            publish=true
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+          echo "Standardzweig $default, Ref $GITHUB_REF, veröffentlichen: $publish"
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: jsonschema installieren
+        run: pip install jsonschema
+
+      - name: Schemas von KiCad holen
+        run: |
+          fetch() { curl --fail --silent --show-error --location --retry 3 -o "$1" "$2"; }
+          fetch pcm.v1.schema.json https://go.kicad.org/pcm/schemas/v1
+          fetch pcm.v2.schema.json https://go.kicad.org/pcm/schemas/v2
+
+      - id: pages
+        if: steps.target.outputs.publish == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: repository.json, packages.json, resources.zip bauen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          BASE_URL="${PAGES_URL:-https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}}"
+          python pcm/build_repository.py --base-url "$BASE_URL" --out site \
+            --schema pcm.v1.schema.json --schema pcm.v2.schema.json \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "Adresse für KiCad: \`$BASE_URL/repository.json\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    name: GitHub Pages
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

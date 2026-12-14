@@ -1,6 +1,6 @@
 name: PCM-Repository
 
-# Gemeinsames KiCad-PCM-Repository für die Plugins (KopperDigger, DiggerRouter, ...).
+# Gemeinsames KiCad-PCM-Repository für die Plugins (KopperDigger, DiggerRouter, DenTiler, ...).
 # Die Plugins bleiben in ihren Repositories und veröffentlichen dort Releases
 # mit PCM-Paket und *pcm-version.json. Dieser Workflow sammelt sie ein
 # (pcm/build_repository.py, Liste in pcm/plugins.json) und veröffentlicht

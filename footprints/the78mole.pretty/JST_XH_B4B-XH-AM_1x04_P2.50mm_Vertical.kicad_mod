@@ -458,7 +458,7 @@
 		(remove_unused_layers no)
 		(uuid "2c2c1aee-ebab-406c-aa51-95e6023d829a")
 	)
-	(model "${USER_LIB_BASE}/userlibs/3dmodels/xh-connectors-1/models3d/XH/B4B-XH-AM.step"
+	(model "${THE78MOLE_LIBS}/3dmodels/xh-connectors-1/models3d/XH/B4B-XH-AM.step"
 		(offset
 			(xyz 0 0 0)
 		)

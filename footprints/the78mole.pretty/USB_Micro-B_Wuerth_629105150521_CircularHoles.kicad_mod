@@ -465,7 +465,7 @@
 		(remove_unused_layers no)
 		(uuid "cc8d9da1-435d-4919-b143-fcdc1d548726")
 	)
-	(model "${USER_LIB_BASE}/userlibs/3dmodels/WR-COM-629105150521.stp"
+	(model "${THE78MOLE_LIBS}/3dmodels/WR-COM-629105150521.stp"
 		(offset
 			(xyz 0 1 1)
 		)

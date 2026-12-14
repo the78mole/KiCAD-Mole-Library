@@ -336,7 +336,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "0d743f6f-559b-46c5-9142-1fef90c164ac")
 	)
-	(model "${PATH_3D_THE78MOLE}/WE-749013011A.stp"
+	(model "${THE78MOLE_LIBS}/3dmodels/WE-749013011A.stp"
 		(offset
 			(xyz 0 0 0)
 		)

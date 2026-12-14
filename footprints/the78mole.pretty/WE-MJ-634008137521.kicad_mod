@@ -297,7 +297,7 @@
 		(thermal_bridge_angle 45)
 		(uuid "c7fab821-d90f-4a49-ab2d-727365c84f75")
 	)
-	(model "${PATH_3D_THE78MOLE}/WE-MJ-634008137521.stp"
+	(model "${THE78MOLE_LIBS}/3dmodels/WE-MJ-634008137521.stp"
 		(offset
 			(xyz 0 2.44 6.91)
 		)

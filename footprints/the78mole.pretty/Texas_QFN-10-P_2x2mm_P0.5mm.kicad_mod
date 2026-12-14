@@ -308,7 +308,7 @@
 		(roundrect_rratio 0.25)
 		(uuid "966adf47-6a2e-4bb0-8410-42cdac91e739")
 	)
-	(model "${USER_LIB_BASE}/userlibs/3dmodels/TI-VQFN-10-HR_RPW0010A.stp"
+	(model "${THE78MOLE_LIBS}/3dmodels/TI-VQFN-10-HR_RPW0010A.stp"
 		(offset
 			(xyz 0 0 0)
 		)

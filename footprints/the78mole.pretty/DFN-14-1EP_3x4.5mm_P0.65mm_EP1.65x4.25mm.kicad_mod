@@ -338,7 +338,7 @@
 		(layers "F.Cu" "F.Mask")
 		(uuid "22f75e20-17ef-45a8-8b89-e7ebce6ad3ee")
 	)
-	(model "${USER_LIB_BASE}/userlibs/3dmodels/VDFN14_QBB_MCH.step"
+	(model "${THE78MOLE_LIBS}/3dmodels/VDFN14_QBB_MCH.step"
 		(offset
 			(xyz 0 0 0)
 		)

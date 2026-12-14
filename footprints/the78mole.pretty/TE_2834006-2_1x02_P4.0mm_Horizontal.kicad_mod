@@ -519,7 +519,7 @@
 		(roundrect_rratio 0.25)
 		(uuid "f6d34a81-f72c-4269-9933-ab33be88e9b9")
 	)
-	(model "${USER_LIB_BASE}/userlibs/3dmodels/c-7-2834006-2-b-3d.stp"
+	(model "${THE78MOLE_LIBS}/3dmodels/c-7-2834006-2-b-3d.stp"
 		(offset
 			(xyz -2 -6 1.9)
 		)

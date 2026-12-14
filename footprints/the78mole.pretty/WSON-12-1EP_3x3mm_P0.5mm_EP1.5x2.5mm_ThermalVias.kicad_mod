@@ -325,7 +325,7 @@
 		(zone_connect 2)
 		(uuid "873d9ab3-c38b-4e91-ba7a-c094cd6d6905")
 	)
-	(model "${USER_LIB_BASE}/userlibs/3dmodels/WSON-12_DRR0012G.stp"
+	(model "${THE78MOLE_LIBS}/3dmodels/WSON-12_DRR0012G.stp"
 		(offset
 			(xyz 0 0 0)
 		)

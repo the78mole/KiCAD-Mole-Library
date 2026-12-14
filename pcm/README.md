@@ -13,6 +13,7 @@ Adresse eintragen, dann oben das Repository „the78mole KiCad Plugins“ wähle
 |---|---|---|
 | KopperDigger | [the78mole/KopperDigger](https://github.com/the78mole/KopperDigger) | Release-Assets `kidig-mcp-pcm-vX.Y.Z.zip` + `.pcm-version.json` |
 | DiggerRouter | [the78mole/DiggerRouter](https://github.com/the78mole/DiggerRouter) | Release-Assets `DiggerRouter-X.Y.Z-pcm.zip` + `pcm-version.json` |
+| DenTiler | [the78mole/DenTiler](https://github.com/the78mole/DenTiler) | Release-Assets `DenTiler-X.Y.Z-pcm.zip` + `pcm-version.json` |
 
 ## Wie es funktioniert
 
@@ -50,7 +51,7 @@ der Plugin-Repositories.
    Fine-grained Token anlegen (*GitHub → Settings → Developer settings →
    Fine-grained tokens*), nur für das Repository `KiCAD-Mole-Library`,
    Berechtigung *Contents: Read and write* (nötig für `repository_dispatch`).
-   In KopperDigger und DiggerRouter als Actions-Secret
+   In KopperDigger, DiggerRouter und DenTiler als Actions-Secret
    `PCM_REPOSITORY_DISPATCH_TOKEN` hinterlegen. Ohne Secret überspringen die
    Plugin-Workflows den Schritt, dann greift der 6-Stunden-Lauf.
 

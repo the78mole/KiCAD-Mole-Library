@@ -22,6 +22,13 @@
       "icon": "pcm/resources/icon.png",
       "version_asset": "^pcm-version\\.json$",
       "max_versions": 20
+    },
+    {
+      "repo": "the78mole/DenTiler",
+      "metadata": "pcm/metadata.json",
+      "icon": "pcm/resources/icon.png",
+      "version_asset": "^pcm-version\\.json$",
+      "max_versions": 20
     }
   ]
 }

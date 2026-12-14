@@ -5,9 +5,10 @@
 [![KiCad PCM](https://img.shields.io/badge/KiCad%20PCM-repository.json-314CB0)](https://the78mole.github.io/KiCAD-Mole-Library/repository.json)
 [![KopperDigger](https://img.shields.io/github/v/release/the78mole/KopperDigger?label=KopperDigger)](https://github.com/the78mole/KopperDigger/releases/latest)
 [![DiggerRouter](https://img.shields.io/github/v/release/the78mole/DiggerRouter?label=DiggerRouter)](https://github.com/the78mole/DiggerRouter/releases/latest)
+[![DenTiler](https://img.shields.io/github/v/release/the78mole/DenTiler?label=DenTiler)](https://github.com/the78mole/DenTiler/releases/latest)
 [![KiCad](https://img.shields.io/badge/KiCad-9%20%7C%2010-314CB0)](https://www.kicad.org/)
 
-Alle eigenen KiCad-Bibliotheken von the78mole an einem Ort: Symbole, Footprints, 3D-Modelle und Design Blocks, dazu ein gemeinsames Repository für den Plugin-Manager (PCM) mit den Plugins KopperDigger und DiggerRouter.
+Alle eigenen KiCad-Bibliotheken von the78mole an einem Ort: Symbole, Footprints, 3D-Modelle und Design Blocks, dazu ein gemeinsames Repository für den Plugin-Manager (PCM) mit den Plugins KopperDigger, DiggerRouter und DenTiler.
 
 | Ordner        | Inhalt                                                        | Herkunft                                                                 |
 |---------------|---------------------------------------------------------------|--------------------------------------------------------------------------|
@@ -34,8 +35,9 @@ nutzen weiterhin die KiCad-Variablen (`${KICADx_3DMODEL_DIR}`).
 
 ## Plugins über den Plugin-Manager (PCM)
 
-Die Plugins [KopperDigger](https://github.com/the78mole/KopperDigger) und
-[DiggerRouter](https://github.com/the78mole/DiggerRouter) bleiben in ihren
+Die Plugins [KopperDigger](https://github.com/the78mole/KopperDigger),
+[DiggerRouter](https://github.com/the78mole/DiggerRouter) und
+[DenTiler](https://github.com/the78mole/DenTiler) bleiben in ihren
 eigenen Repositories, sind aber über ein gemeinsames PCM-Repository
 installierbar. In KiCad unter *Plugin- und Inhaltsverwaltung → Repositories
 verwalten* diese Adresse hinzufügen:

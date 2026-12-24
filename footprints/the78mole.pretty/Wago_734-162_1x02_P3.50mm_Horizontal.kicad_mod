@@ -1,0 +1,228 @@
+(footprint "Wago_734-162_1x02_P3.50mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Molex 734 Male header (for PCBs); Angled solder pin 1 x 1 mm, 734-162 , 2 Pins (http://www.farnell.com/datasheets/2157639.pdf)")
+	(tags "connector Wago  horizontal")
+	(property "Reference" "REF**"
+		(at 1.9 -2.2 0)
+		(layer "F.SilkS")
+		(uuid "4efccdb9-dfb0-4edd-96aa-e8e76c7c68bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wago_734-162_1x02_P3.50mm_Horizontal"
+		(at 1.9 10.5 0)
+		(layer "F.Fab")
+		(uuid "e96e1c9d-8b62-4d27-bd90-dd49e17cb491")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ce2dc65-f79c-45af-85be-7a2974e9ff7c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54c8d0f8-0721-454d-b0e1-23892566cdab")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "connector/Wago"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "57bf21c4-0b9d-417a-9cb9-67c5ce8a393f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.21 -1.41)
+		(end -1.26 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1de43711-afe7-4f65-9d7b-f74dfaf99c4c")
+	)
+	(fp_line
+		(start -3.21 1)
+		(end -3.21 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11477208-07e7-4bf4-81a1-92192dcb47aa")
+	)
+	(fp_line
+		(start -2.91 -1.11)
+		(end -2.91 9.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5494de31-49bc-433e-8781-10b4c32d7534")
+	)
+	(fp_line
+		(start -2.91 9.41)
+		(end 6.71 9.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23dc64e5-14e9-41c4-a59a-2a94b2919245")
+	)
+	(fp_line
+		(start -1.26 -1.11)
+		(end -2.91 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5cadab9c-e3f4-4894-9b4b-34e278539790")
+	)
+	(fp_line
+		(start 1.26 -1.11)
+		(end 2.24 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1ae6803b-0da2-429d-8f50-c53a5dbd8743")
+	)
+	(fp_line
+		(start 6.71 -1.11)
+		(end 4.76 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "94c48058-c2ab-4529-9544-bf67ca4e0daa")
+	)
+	(fp_line
+		(start 6.71 9.41)
+		(end 6.71 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "295c3769-2f3a-4f75-a884-6e9293b315ad")
+	)
+	(fp_rect
+		(start -3.3 -1.5)
+		(end 7.1 9.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7c7b74d5-3f39-4a7b-a711-24703277aca9")
+	)
+	(fp_line
+		(start -0.5 -1)
+		(end 0 -0.292893)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ff746913-bbeb-4966-ad9f-72abc4b28ca8")
+	)
+	(fp_line
+		(start 0 -0.292893)
+		(end 0.5 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "adb0d339-8989-4791-9cd1-5c4b70bb2340")
+	)
+	(fp_rect
+		(start -2.8 -1)
+		(end 6.6 9.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fc05a71b-4015-4004-8b91-95ce24747670")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.9 8.6 0)
+		(layer "F.Fab")
+		(uuid "f341c347-a99c-42bc-bb90-1f8cf6d036c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2 2.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.125)
+		(uuid "6dd08fad-9a5c-4074-bde0-8405c42ba122")
+	)
+	(pad "2" thru_hole oval
+		(at 3.5 0)
+		(size 2 2.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2cefe90d-19bd-4578-82b9-7c4137c1804b")
+	)
+	(embedded_fonts no)
+	(model "${THE78MOLE_LIBS}/3dmodels/WAGO_734-162.stp"
+		(offset
+			(xyz 6.6 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
+)
